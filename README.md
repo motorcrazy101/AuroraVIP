@@ -19,15 +19,26 @@
 
 ---
 
-## 🆕 New in 1.1.0
+## 🆕 New in 1.2.0
 
-- 🎀 **Her new look**, drawn fresh: standing, sitting, in her chair, napping, and **peeking over your taskbar**
+- 🚶 **She really walks** around your desktop now (also in 2D), and **peeks over your taskbar** the right way
+- 🙈 **She gets out of your way:** press **Ctrl+Shift+H**, or tell her "hide for 10 minutes", "scoot over" or "come back"
+- 👂 **She hears her name better**, even when it sounds like "Rora"
+- 🎮 **No more surprise game launches:** talking about a game ("what if I play…", "it's open world") just chats about it
+- ⚡ **Faster offline brain** that fits better on 8 GB graphics cards
+
+<details>
+<summary><b>What was new in 1.1.0</b></summary>
+
+- 🎀 **Her new look**, drawn fresh: standing, sitting, in her chair, napping, and peeking over your taskbar
 - 🚶 **She walks** around your desktop
 - 💃 **Smooth dances** (ask her to dance, or say "9mm") plus 15 cute gestures
 - 🗣️ **Her voice** (optional): she talks out loud in her own voice
 - 🧠 **Offline brain** (optional): she keeps chatting if the VIP server is down
 - 🖥️ **PC check:** she shows what your PC can handle before downloading anything
 - 📦 **Installer** with desktop and Start menu shortcuts
+
+</details>
 
 ## ✨ What she can do
 
@@ -38,6 +49,7 @@
 - 📝 **Notes, lists, reminders, timers & alarms**
 - 💻 **Coding help:** checks your files, explains code and fixes your builds (only changes files when you say yes)
 - 🌙 **Check-ins:** break reminders while gaming, bedtime nudges and a morning brief
+- 🙈 **Hides when you need your screen:** Ctrl+Shift+H, or just ask her
 - 📜 **Chat log:** read your conversations with her anytime (saved only on your PC)
 - 🔄 **Updates herself** with one click when a new version is out
 
