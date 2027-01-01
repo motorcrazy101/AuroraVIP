@@ -19,33 +19,42 @@
 
 ---
 
-## 🆕 New in 1.2.0
+## 🆕 New in 1.3.0
 
-- 🚶 **She really walks** around your desktop now (also in 2D), and **peeks over your taskbar** the right way
-- 🙈 **She gets out of your way:** press **Ctrl+Shift+H**, or tell her "hide for 10 minutes", "scoot over" or "come back"
-- 👂 **She hears her name better**, even when it sounds like "Rora"
-- 🎮 **No more surprise game launches:** talking about a game ("what if I play…", "it's open world") just chats about it
-- ⚡ **Faster offline brain** that fits better on 8 GB graphics cards
+- 🎮 **Chibi game mode:** when you play, she turns into a tiny chibi and chills in the corner. Say **"move to the top left corner"** (any corner) to move her
+- 🗺️ **Quest help:** ask "what do I do for this quest?", "is this a glitch?" or "check for a guide on my quest"
+- 🔎 **Research helper:** "research the best budget headset" and she tells you the answer and saves a write-up with links
+- ✉️ **Email drafts:** she writes your email and opens it in Gmail, and you press Send yourself
+- 🛠️ **App builder:** "make me a little app that tracks my workouts" and she builds it for you
+- ✋ **Cancel:** misheard you? Press Right Ctrl again while she's thinking and say it again
+- 👀 **She can see your game again**
+- ⚡ **Smoother and faster:** no more mouse or typing lag, quicker replies, and your games always come first
 
 <details>
-<summary><b>What was new in 1.1.0</b></summary>
+<summary><b>What was new in 1.2.0 and 1.1.0</b></summary>
 
-- 🎀 **Her new look**, drawn fresh: standing, sitting, in her chair, napping, and peeking over your taskbar
-- 🚶 **She walks** around your desktop
-- 💃 **Smooth dances** (ask her to dance, or say "9mm") plus 15 cute gestures
-- 🗣️ **Her voice** (optional): she talks out loud in her own voice
-- 🧠 **Offline brain** (optional): she keeps chatting if the VIP server is down
-- 🖥️ **PC check:** she shows what your PC can handle before downloading anything
-- 📦 **Installer** with desktop and Start menu shortcuts
+**1.2.0**
+- 🚶 She really walks around your desktop (also in 2D), and peeks over your taskbar the right way
+- 🙈 She gets out of your way: Ctrl+Shift+H, "hide for 10 minutes", "scoot over", "come back"
+- 👂 She hears her name better, even when it sounds like "Rora"
+- 🎮 No more surprise game launches when you just talk about a game
+- ⚡ Faster offline brain
+
+**1.1.0**
+- 🎀 Her new look: standing, sitting, in her chair, napping, and peeking over your taskbar
+- 💃 Smooth dances (ask her to dance, or say "9mm") plus 15 cute gestures
+- 🗣️ Her voice and 🧠 offline brain (optional downloads), with a PC check first
+- 📦 Installer with desktop and Start menu shortcuts
 
 </details>
 
 ## ✨ What she can do
 
 - 💬 **Chat with you:** type to her, or **hold Right Ctrl and talk**
-- 🎮 **Games:** looks at your game (when you let her) and gives tips, guides and boss-fight hype
+- 🎮 **Games:** turns into a chibi in the corner while you play, looks at your game (when you let her), and helps with quests, guides, glitches and boss-fight hype
 - ▶️ **YouTube & music:** play, pause, skip, volume, switch tabs, search for you
 - 🎧 **Discord help:** mute, deafen, jump to channels and DMs, read and send messages (always asks first)
+- 🔎 **Research, email drafts and little apps:** she looks things up, writes emails (you press Send) and builds small apps for you
 - 📝 **Notes, lists, reminders, timers & alarms**
 - 💻 **Coding help:** checks your files, explains code and fixes your builds (only changes files when you say yes)
 - 🌙 **Check-ins:** break reminders while gaming, bedtime nudges and a morning brief
